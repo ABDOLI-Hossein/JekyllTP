@@ -1,0 +1,19 @@
+- id: amina-correia
+  name: "Amina Correia"
+  organization: "Piscine olympique"
+  role: "Coach sportive"
+
+- id: julien-fontaine
+  name: "Julien Fontaine"
+  organization: "Université Claude Bernard Lyon 1"
+  role: "Maître de conférences"
+
+- id: lina-moreau
+  name: "Lina Moreau"
+  organization: "Institut de recherche en informatique"
+  role: "Chercheuse en vision par ordinateur"
+
+- id: Hossein-abdoli
+  name: "Hossein ABDOLI"
+  organization: "université Lyon 2"
+  role: "Developpeur"

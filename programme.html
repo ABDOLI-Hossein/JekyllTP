@@ -1,0 +1,56 @@
+---
+layout: default
+title: Programme
+---
+<section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Programme</h1><p class="lead mb-0">Retrouvez les conférences, ateliers et démonstrations de la journée.</p></div></section>
+<section class="container py-5">
+   <!-- TODO : parcourir les sessions -->
+    {% for s in site.data.sessions  %}
+    <article class="session-card">
+      <div class="d-flex flex-column flex-md-row gap-3">
+
+        <div class="session-time">
+          <!-- TODO : afficher l'heure de début et de fin -->
+           {{s.time}} - {{s.end}}
+        </div>
+
+        <div class="flex-grow-1">
+
+          <h2 class="h5 section-title">
+            <!-- TODO : afficher le titre de la session -->
+             {{s.title}}
+          </h2>
+
+          {% if s.kind == "pleniere" %}
+            <span class="badge kind-badge" >
+              Pleniere
+            </span>
+          {% endif %}
+          <p class="text-secondary small" >
+            <!-- TODO : afficher la salle -->
+          </p>
+
+          <!-- TODO : parcourir les communications de la session -->
+
+          
+            <!-- TODO : afficher le titre de la communication -->
+             {% for talk in s.talks %}
+            
+             <div class="border-top pt-2 mt-2">
+              {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
+              {% if speaker %}
+                  Titre: {{ talk.title }} , speaker:{{talk.name}}
+              {% else %}
+                <p class="text-danger">Intervenant à préciser</p>
+              {% endif %}
+             </div>
+             {% endfor %}
+            <!-- TODO : retrouver et afficher l'intervenant -->
+         
+
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+   <!-- Fin TODO : parcourir les sessions -->
+  </section>
